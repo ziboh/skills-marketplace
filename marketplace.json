@@ -8,10 +8,10 @@
     "description": "Hand-picked Agent Skills from leading development teams and the community",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md"
   },
-  "generatedAt": "2026-11-29T04:33:11.548Z",
-  "total": 1269,
+  "generatedAt": "2026-11-30T05:03:09.465Z",
+  "total": 1306,
   "stats": {
-    "withRepo": 1269,
+    "withRepo": 1306,
     "withoutRepo": 0
   },
   "skills": [
@@ -7404,6 +7404,48 @@
       "homepage": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup"
     },
     {
+      "name": "redya-xiaohongshu",
+      "description": "Create Xiaohongshu posts, Live Photos and review copy",
+      "tags": [],
+      "repo": "rnthking/redya-skills",
+      "homepage": "https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu"
+    },
+    {
+      "name": "hermoso",
+      "description": "Ad research, image and video ads, posting, campaign management",
+      "tags": [],
+      "repo": "hermoso-ai/hermoso",
+      "homepage": "https://github.com/hermoso-ai/hermoso/tree/main/skills"
+    },
+    {
+      "name": "backlink-guard",
+      "description": "Vet link sources against Google spam policies before submitting",
+      "tags": [],
+      "repo": "zhuyansen/backlink-guard",
+      "homepage": "https://github.com/zhuyansen/backlink-guard"
+    },
+    {
+      "name": "thinkwithblack-skill",
+      "description": "365 bilingual marketing workflows for ads, pricing, and customer retention.",
+      "tags": [],
+      "repo": "backtrue/thinkwithblack-skill",
+      "homepage": "https://github.com/backtrue/thinkwithblack-skill"
+    },
+    {
+      "name": "clips-kitty",
+      "description": "Turn long videos into captioned vertical clips locally",
+      "tags": [],
+      "repo": "ColinGPT9/clips-studio",
+      "homepage": "https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty"
+    },
+    {
+      "name": "marketing-agent",
+      "description": "Analyze and manage Meta and Google Ads via GoMarble MCP",
+      "tags": [],
+      "repo": "gomarble-ai/marketing-agent",
+      "homepage": "https://github.com/gomarble-ai/marketing-agent"
+    },
+    {
       "name": "nutrient-agent-skill",
       "description": "Document processing with Nutrient DWS API: convert (PDF/DOCX/XLSX/PPTX/HTML/images), extract text/tables, OCR (20+ languages), redact PII (pattern + AI), watermark, digital signatures, form filling. [MCP server](https://www.npmjs.com/package/@nutrient-sdk/dws-mcp-server) also available.",
       "tags": [],
@@ -7876,8 +7918,8 @@
       "name": "foreign-academic-translator",
       "description": "Translate foreign academic handouts into Chinese with subject glossaries",
       "tags": [],
-      "repo": "Koloyaaa/foreign-academic-translator-skill",
-      "homepage": "https://github.com/Koloyaaa/foreign-academic-translator-skill/tree/main/skills/foreign-academic-translator"
+      "repo": "Koloyaaa/academic-translation-toolkit",
+      "homepage": "https://github.com/Koloyaaa/academic-translation-toolkit"
     },
     {
       "name": "dyz-gongwen-skills",
@@ -7906,6 +7948,34 @@
       "tags": [],
       "repo": "Frihet-io/frihet-mcp",
       "homepage": "https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp"
+    },
+    {
+      "name": "parent-recap",
+      "description": "Evening email brief of Finnish school, daycare and club messages",
+      "tags": [],
+      "repo": "kinlace/parent-recap",
+      "homepage": "https://github.com/kinlace/parent-recap"
+    },
+    {
+      "name": "seekter",
+      "description": "Daily job search, rule-based filtering and form filling in Chrome",
+      "tags": [],
+      "repo": "selfishprimate/seekter",
+      "homepage": "https://github.com/selfishprimate/seekter"
+    },
+    {
+      "name": "translate-book-arxiv",
+      "description": "Translate arXiv papers into print-ready editions from their LaTeX source",
+      "tags": [],
+      "repo": "kcy4334-lgtm/translate-book-arxiv",
+      "homepage": "https://github.com/kcy4334-lgtm/translate-book-arxiv"
+    },
+    {
+      "name": "slidemuse",
+      "description": "Turn PDFs and papers into styled slides",
+      "tags": [],
+      "repo": "helloo1568/slidemuse",
+      "homepage": "https://github.com/helloo1568/slidemuse"
     },
     {
       "name": "kilo-kit-mcp",
@@ -8525,7 +8595,7 @@
     },
     {
       "name": "archify",
-      "description": "Generate validated interactive architecture diagrams from codebases or system descriptions",
+      "description": "Ten interactive HTML diagram types and explainers for anything",
       "tags": [],
       "repo": "tt-a1i/archify",
       "homepage": "https://github.com/tt-a1i/archify/tree/main/archify"
@@ -8930,6 +9000,118 @@
       "homepage": "https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page"
     },
     {
+      "name": "100x-engineer-skill",
+      "description": "Agentic engineering with formal verification and independent model review.",
+      "tags": [],
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "homepage": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    },
+    {
+      "name": "telegram-bot-ui",
+      "description": "Design Telegram bot keyboards, widgets and Mini Apps",
+      "tags": [],
+      "repo": "hlibsuslov/telegram-bot-ui",
+      "homepage": "https://github.com/hlibsuslov/telegram-bot-ui"
+    },
+    {
+      "name": "anysearch",
+      "description": "Search web and domain sources with parallel queries",
+      "tags": [],
+      "repo": "anysearch-ai/anysearch-skill",
+      "homepage": "https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md"
+    },
+    {
+      "name": "tui-design-skill",
+      "description": "Design and review clean, professional terminal UIs and CLIs",
+      "tags": [],
+      "repo": "gfargo/tui-design-skill",
+      "homepage": "https://github.com/gfargo/tui-design-skill"
+    },
+    {
+      "name": "agent-first-browse",
+      "description": "Token-efficient Playwright browser automation skill and zero-API MCP server",
+      "tags": [],
+      "repo": "SandeepAi369/Agent-first-browse",
+      "homepage": "https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse"
+    },
+    {
+      "name": "apple-dev-docs",
+      "description": "Search Apple developer docs and WWDC transcripts via MCP/CLI",
+      "tags": [],
+      "repo": "BingoWon/apple-rag-mcp",
+      "homepage": "https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs"
+    },
+    {
+      "name": "ryugi",
+      "description": "Interactive artboards, design docs and reviews for coding agents",
+      "tags": [],
+      "repo": "Innei/ryugi",
+      "homepage": "https://github.com/Innei/ryugi"
+    },
+    {
+      "name": "e2e",
+      "description": "Write, run and debug end-to-end tests for web and mobile",
+      "tags": [],
+      "repo": "e2e-inc/e2e",
+      "homepage": "https://github.com/e2e-inc/e2e/tree/main/skills/e2e"
+    },
+    {
+      "name": "dashboard-design-skill",
+      "description": "Clean, honest dashboard UI for web and SwiftUI",
+      "tags": [],
+      "repo": "abdiraimov-otabek/dashboard-design-skill",
+      "homepage": "https://github.com/abdiraimov-otabek/dashboard-design-skill"
+    },
+    {
+      "name": "aae",
+      "description": "Hypothesis-driven performance optimization with verified patches and PDF reports",
+      "tags": [],
+      "repo": "CHSZLab/AgenticAlgorithmEngineering",
+      "homepage": "https://github.com/CHSZLab/AgenticAlgorithmEngineering"
+    },
+    {
+      "name": "skills",
+      "description": "UI craft, design tokens, SVG, sound and launch film skills",
+      "tags": [],
+      "repo": "HKTITAN/skills",
+      "homepage": "https://github.com/HKTITAN/skills"
+    },
+    {
+      "name": "oya-browser",
+      "description": "Real Chrome browser automation and Playwright playbooks for coding agents",
+      "tags": [],
+      "repo": "OyadotAI/oya-browser",
+      "homepage": "https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser"
+    },
+    {
+      "name": "FlutterGuard",
+      "description": "Static security audit of released Flutter APKs on Android",
+      "tags": [],
+      "repo": "anasfik/FlutterGuard",
+      "homepage": "https://github.com/anasfik/FlutterGuard/tree/main/skill"
+    },
+    {
+      "name": "skills",
+      "description": "49 skills for testing, design review, refactoring and deploys",
+      "tags": [],
+      "repo": "off-grid-ai/skills",
+      "homepage": "https://github.com/off-grid-ai/skills"
+    },
+    {
+      "name": "hyper-elements",
+      "description": "Write emails, pages, PDFs and images as React components",
+      "tags": [],
+      "repo": "hyper-elements/hyper-elements",
+      "homepage": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements"
+    },
+    {
+      "name": "email-testing",
+      "description": "Preview and check any HTML email in Outlook and Gmail",
+      "tags": [],
+      "repo": "hyper-elements/hyper-elements",
+      "homepage": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing"
+    },
+    {
       "name": "context-fundamentals",
       "description": "Understand what context is, why it matters, and the anatomy of context in agent systems",
       "tags": [],
@@ -9180,6 +9362,27 @@
       "tags": [],
       "repo": "wrg32786/aigent-os",
       "homepage": "https://github.com/wrg32786/aigent-os"
+    },
+    {
+      "name": "contextcore",
+      "description": "Cross-agent session relay and source-cited memory across coding assistants",
+      "tags": [],
+      "repo": "qingsongcui/ContextCore",
+      "homepage": "https://github.com/qingsongcui/ContextCore"
+    },
+    {
+      "name": "skill-router",
+      "description": "Routes each Claude Code prompt to the right installed skill",
+      "tags": [],
+      "repo": "hussi9/skill-router",
+      "homepage": "https://github.com/hussi9/skill-router"
+    },
+    {
+      "name": "compound-memory",
+      "description": "Cross-session, cross-machine long-term memory for Claude Code and Codex",
+      "tags": [],
+      "repo": "Protocol-zero-0/compound-memory",
+      "homepage": "https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory"
     },
     {
       "name": "universal-examprep-skill",
@@ -9672,6 +9875,13 @@
       "homepage": "https://github.com/mhfed/vn-law-check"
     },
     {
+      "name": "lgpd-skills",
+      "description": "LGPD privacy audits, consent ledgers and DSAR endpoints",
+      "tags": [],
+      "repo": "goul4rt/lgpd-skills",
+      "homepage": "https://github.com/goul4rt/lgpd-skills"
+    },
+    {
       "name": "ru-marketplace-mcp",
       "description": "15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys",
       "tags": [],
@@ -9684,6 +9894,55 @@
       "tags": [],
       "repo": "everyinfra/everyinfra-agent-plugins",
       "homepage": "https://github.com/everyinfra/everyinfra-agent-plugins"
+    },
+    {
+      "name": "motion-skills",
+      "description": "Motion graphics and video skills: kinetic type, charts, explainers",
+      "tags": [],
+      "repo": "iart-ai/motion-skills",
+      "homepage": "https://github.com/iart-ai/motion-skills"
+    },
+    {
+      "name": "bloom",
+      "description": "Financial harness for agents: payments, trades, wallets, passkey approvals",
+      "tags": [],
+      "repo": "bloom-directory/bloom",
+      "homepage": "https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom"
+    },
+    {
+      "name": "alphasift",
+      "description": "Quantitative stock screener across seven exchanges with filing guardrails",
+      "tags": [],
+      "repo": "ZhuLinsen/alphasift",
+      "homepage": "https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift"
+    },
+    {
+      "name": "cansub-reverse-engineering",
+      "description": "Reverse engineer CAN bus signals into DBC files",
+      "tags": [],
+      "repo": "CSS-Electronics/can-bus-reverse-engineering-skills",
+      "homepage": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering"
+    },
+    {
+      "name": "trackflow",
+      "description": "Local Apache-2.0 ONNX video object tracking, search, and Parquet export",
+      "tags": [],
+      "repo": "obendidi/trackflow",
+      "homepage": "https://github.com/obendidi/trackflow/tree/main/skills/trackflow"
+    },
+    {
+      "name": "ToolUniverse",
+      "description": "Biomedical research skills for drug discovery, oncology and rare disease",
+      "tags": [],
+      "repo": "mims-harvard/ToolUniverse",
+      "homepage": "https://github.com/mims-harvard/ToolUniverse/tree/main/skills"
+    },
+    {
+      "name": "find-reverse-engineered",
+      "description": "Find open-source reverse-engineered tools for closed apps and devices",
+      "tags": [],
+      "repo": "alexgaoth/awesome-reverse-engineered",
+      "homepage": "https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered"
     },
     {
       "name": "n8n-code-javascript",
