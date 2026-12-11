@@ -8,10 +8,10 @@
     "description": "Hand-picked Agent Skills from leading development teams and the community",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md"
   },
-  "generatedAt": "2026-12-10T11:59:56.234Z",
-  "total": 1306,
+  "generatedAt": "2026-12-11T12:45:37.574Z",
+  "total": 1363,
   "stats": {
-    "withRepo": 1306,
+    "withRepo": 1363,
     "withoutRepo": 0
   },
   "skills": [
@@ -439,11 +439,11 @@
       "author": "TestMu AI"
     },
     {
-      "name": "kanecli-skill",
+      "name": "kane-cli",
       "description": "Generate and run browser tests from natural-language objectives via kane-cli",
       "tags": [],
-      "repo": "LambdaTest/agent-skills",
-      "homepage": "https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill",
+      "repo": "LambdaTest/kane-cli",
+      "homepage": "https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli",
       "author": "TestMu AI"
     },
     {
@@ -1149,6 +1149,62 @@
       "repo": "clickhouse/skills",
       "homepage": "https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev",
       "author": "ClickHouse"
+    },
+    {
+      "name": "postgres-migrations",
+      "description": "Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations",
+      "author": "PostgresAI"
+    },
+    {
+      "name": "postgres-query-tuning",
+      "description": "Diagnose and optimize slow PostgreSQL queries using EXPLAIN (ANALYZE, BUFFERS), indexes, and pg_stat_statements",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning",
+      "author": "PostgresAI"
+    },
+    {
+      "name": "postgres-schema-design",
+      "description": "Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design",
+      "author": "PostgresAI"
+    },
+    {
+      "name": "postgres-operations",
+      "description": "Production PostgreSQL operations: VACUUM/autovacuum, bloat, wraparound, locks, WAL, replication, and PITR",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations",
+      "author": "PostgresAI"
+    },
+    {
+      "name": "postgres-testing",
+      "description": "Verify PostgreSQL migrations, DDL lock modes, and query plans before production deployment",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing",
+      "author": "PostgresAI"
+    },
+    {
+      "name": "postgres-hacking",
+      "description": "PostgreSQL C core internals, catalog/lock-mode verification, and patch development",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking",
+      "author": "PostgresAI"
+    },
+    {
+      "name": "postgresai",
+      "description": "PostgresAI Monitoring v4, DuckDB SQL telemetry, and automated database checkups",
+      "tags": [],
+      "repo": "postgres-ai/postgresai",
+      "homepage": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai",
+      "author": "PostgresAI"
     },
     {
       "name": "remotion",
@@ -7446,6 +7502,34 @@
       "homepage": "https://github.com/gomarble-ai/marketing-agent"
     },
     {
+      "name": "ReelCue",
+      "description": "Scores videos with reference-guided original music and timed sound effects.",
+      "tags": [],
+      "repo": "bmz404/ReelCue",
+      "homepage": "https://github.com/bmz404/ReelCue"
+    },
+    {
+      "name": "seo-coach",
+      "description": "Beginner SEO coaching on your own site, step by step",
+      "tags": [],
+      "repo": "akseolabs-seo/seo-coach",
+      "homepage": "https://github.com/akseolabs-seo/seo-coach"
+    },
+    {
+      "name": "video-agent-skills",
+      "description": "Script, edit and publish short-form and YouTube videos",
+      "tags": [],
+      "repo": "Melvynx/video-agent-skills",
+      "homepage": "https://github.com/Melvynx/video-agent-skills"
+    },
+    {
+      "name": "social-media-agent-skills",
+      "description": "Social media research skills: outlier posts, comment mining, ads, influencers",
+      "tags": [],
+      "repo": "ScrapeAtlas/social-media-agent-skills",
+      "homepage": "https://github.com/ScrapeAtlas/social-media-agent-skills"
+    },
+    {
       "name": "nutrient-agent-skill",
       "description": "Document processing with Nutrient DWS API: convert (PDF/DOCX/XLSX/PPTX/HTML/images), extract text/tables, OCR (20+ languages), redact PII (pattern + AI), watermark, digital signatures, form filling. [MCP server](https://www.npmjs.com/package/@nutrient-sdk/dws-mcp-server) also available.",
       "tags": [],
@@ -7976,6 +8060,41 @@
       "tags": [],
       "repo": "helloo1568/slidemuse",
       "homepage": "https://github.com/helloo1568/slidemuse"
+    },
+    {
+      "name": "coordinator",
+      "description": "Run several Claude or Codex agents as one delivery team",
+      "tags": [],
+      "repo": "Heyvhuang/copybook-skills",
+      "homepage": "https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator"
+    },
+    {
+      "name": "PPHTML-BD",
+      "description": "Run interactive HTML pages inside PowerPoint slide shows",
+      "tags": [],
+      "repo": "Krocean/PPHTML-BD",
+      "homepage": "https://github.com/Krocean/PPHTML-BD"
+    },
+    {
+      "name": "tweakidea",
+      "description": "Evaluate startup ideas across 14 dimensions with cited research",
+      "tags": [],
+      "repo": "eph5xx/tweakidea",
+      "homepage": "https://github.com/eph5xx/tweakidea"
+    },
+    {
+      "name": "mcp",
+      "description": "Run Taskade projects, agents and automations from your agent",
+      "tags": [],
+      "repo": "taskade/mcp",
+      "homepage": "https://github.com/taskade/mcp"
+    },
+    {
+      "name": "humanpen-skill",
+      "description": "Rewrite DOCX/PPTX in place, incl. Arabic",
+      "tags": [],
+      "repo": "humanpen/humanpen-skill",
+      "homepage": "https://github.com/humanpen/humanpen-skill"
     },
     {
       "name": "kilo-kit-mcp",
@@ -8532,7 +8651,7 @@
     },
     {
       "name": "motionboard",
-      "description": "Make product launch films from 38 Apple/Linear-style shot recipes.",
+      "description": "Make launch videos from 100+ HyperFrames motion-design shot recipes",
       "tags": [],
       "repo": "krisyangdev/motionboard",
       "homepage": "https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard"
@@ -8755,6 +8874,13 @@
       "homepage": "https://github.com/prisma/skills"
     },
     {
+      "name": "claude-security-skills",
+      "description": "Eight security review skills: secrets, Python SAST, vulnerable dependencies, Dockerfiles, HTTP headers, CORS, JWTs and prompt injection, standard library only and also runnable in CI",
+      "tags": [],
+      "repo": "NovaCode37/claude-security-skills",
+      "homepage": "https://github.com/NovaCode37/claude-security-skills"
+    },
+    {
       "name": "evaluate-skill",
       "description": "Measures skill reliability with repeated runs, with and without it",
       "tags": [],
@@ -8923,11 +9049,11 @@
       "homepage": "https://github.com/kyy-logs/code-review-gate-skill"
     },
     {
-      "name": "ai-code-review-triage",
+      "name": "looks-good-to-ai",
       "description": "Three-pass review workflow for AI-generated pull requests",
       "tags": [],
-      "repo": "laulauraluo/ai-code-review-triage",
-      "homepage": "https://github.com/laulauraluo/ai-code-review-triage"
+      "repo": "laulauraluo/looks-good-to-ai",
+      "homepage": "https://github.com/laulauraluo/looks-good-to-ai"
     },
     {
       "name": "agentic-design-systems",
@@ -9110,6 +9236,209 @@
       "tags": [],
       "repo": "hyper-elements/hyper-elements",
       "homepage": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing"
+    },
+    {
+      "name": "ui-craft",
+      "description": "Design judgment for AI agents: detects generic UI, scores screens",
+      "tags": [],
+      "repo": "educlopez/ui-craft",
+      "homepage": "https://github.com/educlopez/ui-craft"
+    },
+    {
+      "name": "loophole-security-scan",
+      "description": "Run Loophole SAST scans, triage findings, fix and verify",
+      "tags": [],
+      "repo": "rootsiemen/loophole",
+      "homepage": "https://github.com/rootsiemen/loophole/tree/main/skills/loophole-security-scan"
+    },
+    {
+      "name": "ripwire",
+      "description": "Ranked call-graph map, blast radius and quality-delta checks for agents",
+      "tags": [],
+      "repo": "redhat-et/ripwire",
+      "homepage": "https://github.com/redhat-et/ripwire/tree/main/skills"
+    },
+    {
+      "name": "printing-press",
+      "description": "Generates agent-first Go CLIs and MCP servers for any API",
+      "tags": [],
+      "repo": "mvanhorn/cli-printing-press",
+      "homepage": "https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press"
+    },
+    {
+      "name": "worktree-compose",
+      "description": "Run an isolated Docker Compose stack per git worktree",
+      "tags": [],
+      "repo": "mostafasudo/worktree-compose",
+      "homepage": "https://github.com/mostafasudo/worktree-compose/blob/main/SKILL.md"
+    },
+    {
+      "name": "openqodex",
+      "description": "Pre-push code review: scanners plus a separate reviewer",
+      "tags": [],
+      "repo": "openqodex/openqodex",
+      "homepage": "https://github.com/openqodex/openqodex/tree/main/skills/openqodex"
+    },
+    {
+      "name": "avoid-ai-design",
+      "description": "Audits AI-generated frontend for 90 design tells, with a scanner",
+      "tags": [],
+      "repo": "funboy322/avoid-ai-design",
+      "homepage": "https://github.com/funboy322/avoid-ai-design"
+    },
+    {
+      "name": "genjutsu",
+      "description": "Motion, design systems and whole websites for Web, Android, SwiftUI",
+      "tags": [],
+      "repo": "AThevon/genjutsu",
+      "homepage": "https://github.com/AThevon/genjutsu"
+    },
+    {
+      "name": "ponytail",
+      "description": "Simplify code by stripping unnecessary complexity",
+      "tags": [],
+      "repo": "DietrichGebert/ponytail",
+      "homepage": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "name": "api-anything",
+      "description": "Call websites as JSON APIs instead of driving a browser",
+      "tags": [],
+      "repo": "goodnight000/api-anything",
+      "homepage": "https://github.com/goodnight000/api-anything/tree/main/skills/api-anything"
+    },
+    {
+      "name": "web-router",
+      "description": "Search, read and research the web; search works keyless",
+      "tags": [],
+      "repo": "Nimbleway/webrouter",
+      "homepage": "https://github.com/Nimbleway/webrouter/tree/main/skills/web-router"
+    },
+    {
+      "name": "framework",
+      "description": "AI-Driven Development framework: from idea to draft pull request",
+      "tags": [],
+      "repo": "ai-driven-dev/framework",
+      "homepage": "https://github.com/ai-driven-dev/framework"
+    },
+    {
+      "name": "bello",
+      "description": "Delegate coding to Bello with supervisor, reviewer and adversary roles",
+      "tags": [],
+      "repo": "Makson179/Bello",
+      "homepage": "https://github.com/Makson179/Bello/tree/main/plugins/bello"
+    },
+    {
+      "name": "herdr-jev",
+      "description": "Multi-model triage and triad orchestration for coding agents",
+      "tags": [],
+      "repo": "flaviomartil/herdr-jev",
+      "homepage": "https://github.com/flaviomartil/herdr-jev/tree/main/skills/herdr-jev"
+    },
+    {
+      "name": "LGUI",
+      "description": "Build and preview game interfaces across engines with LGUI",
+      "tags": [],
+      "repo": "LumioGames/LGUI",
+      "homepage": "https://github.com/LumioGames/LGUI"
+    },
+    {
+      "name": "cinematic-ui",
+      "description": "Direct websites like films: director, shot list, screened frames",
+      "tags": [],
+      "repo": "akseolabs-seo/cinematic-ui",
+      "homepage": "https://github.com/akseolabs-seo/cinematic-ui"
+    },
+    {
+      "name": "trustabl-scan",
+      "description": "Scan AI agent code for reliability and safety gaps",
+      "tags": [],
+      "repo": "trustabl/agent-reliability-analyzer",
+      "homepage": "https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan"
+    },
+    {
+      "name": "ai-security-audit",
+      "description": "Secure-coding rules, diff checks and P0–P3 security audits",
+      "tags": [],
+      "repo": "57blocks/ai-security-audit",
+      "homepage": "https://github.com/57blocks/ai-security-audit"
+    },
+    {
+      "name": "qa",
+      "description": "QA skills for test automation, API, load and security testing",
+      "tags": [],
+      "repo": "testland/qa",
+      "homepage": "https://github.com/testland/qa"
+    },
+    {
+      "name": "awesome-agent-skills",
+      "description": "50 skills for code review, audits, testing, debugging and git",
+      "tags": [],
+      "repo": "khasky/awesome-agent-skills",
+      "homepage": "https://github.com/khasky/awesome-agent-skills"
+    },
+    {
+      "name": "suzhe-ui",
+      "description": "Minimalist web UI design skill with two layout registers",
+      "tags": [],
+      "repo": "suzhe-ai/suzhe-ui",
+      "homepage": "https://github.com/suzhe-ai/suzhe-ui/tree/main/skills/suzhe-ui"
+    },
+    {
+      "name": "wasp-agent-plugins",
+      "description": "Official skills and plugins for building full-stack Wasp apps",
+      "tags": [],
+      "repo": "wasp-lang/wasp-agent-plugins",
+      "homepage": "https://github.com/wasp-lang/wasp-agent-plugins"
+    },
+    {
+      "name": "agent-web-search",
+      "description": "Multi-provider web search CLI, MCP server, and skill",
+      "tags": [],
+      "repo": "JerryLiu369/agent-web-search",
+      "homepage": "https://github.com/JerryLiu369/agent-web-search/tree/main/skills/agent-web-search"
+    },
+    {
+      "name": "mearl",
+      "description": "Automate logged-in Chrome, live-mock APIs, control desktop and mobile",
+      "tags": [],
+      "repo": "mearlhq/mearl",
+      "homepage": "https://github.com/mearlhq/mearl/tree/main/skills/mearl"
+    },
+    {
+      "name": "edgeone-makers-tools",
+      "description": "Build and deploy full-stack apps to EdgeOne Makers",
+      "tags": [],
+      "repo": "TencentEdgeOne/edgeone-makers-tools",
+      "homepage": "https://github.com/TencentEdgeOne/edgeone-makers-tools"
+    },
+    {
+      "name": "testsprite-verify",
+      "description": "Runs TestSprite end-to-end tests after each feature lands",
+      "tags": [],
+      "repo": "TestSprite/testsprite-cli",
+      "homepage": "https://github.com/TestSprite/testsprite-cli/blob/main/skills/testsprite-verify.skill.md"
+    },
+    {
+      "name": "skills",
+      "description": "Phone app skills for agents on real iPhone and Android",
+      "tags": [],
+      "repo": "lusor-ai/lusor",
+      "homepage": "https://github.com/lusor-ai/lusor/tree/main/skills"
+    },
+    {
+      "name": "mint-threejs-skills",
+      "description": "Build Three.js apps and games with Mint MCP 3D assets",
+      "tags": [],
+      "repo": "mintdotgg/mint-threejs-skills",
+      "homepage": "https://github.com/mintdotgg/mint-threejs-skills"
+    },
+    {
+      "name": "sendbird-client-plugin",
+      "description": "Sendbird Chat, UIKit and Calls for iOS, Android and React",
+      "tags": [],
+      "repo": "sendbird/sendbird-client-plugin",
+      "homepage": "https://github.com/sendbird/sendbird-client-plugin"
     },
     {
       "name": "context-fundamentals",
@@ -9385,6 +9714,20 @@
       "homepage": "https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory"
     },
     {
+      "name": "ccc",
+      "description": "AST-based semantic code search and incremental indexing for coding agents",
+      "tags": [],
+      "repo": "cocoindex-io/cocoindex-code",
+      "homepage": "https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc"
+    },
+    {
+      "name": "Luci-skills",
+      "description": "Search local screen history and meeting notes with LUCI",
+      "tags": [],
+      "repo": "Memories-ai-labs/Luci-skills",
+      "homepage": "https://github.com/Memories-ai-labs/Luci-skills"
+    },
+    {
       "name": "universal-examprep-skill",
       "description": "Multimodal grounded active-learning tutor for college textbooks (PDF/PPTX/DOCX). Features native PDF vector diagram cropping (`pypdfium2`), real homework quiz banks, hard exit-code anti-hallucination, and persistent cross-session state. Tested on 1,000+ pages of real college courseware on small cheap models.",
       "tags": [],
@@ -9554,7 +9897,7 @@
     },
     {
       "name": "ru-text",
-      "description": "Russian text quality: ~1,040 rules for typography, info-style, editorial, UX writing, business correspondence. Cross-platform: Claude Code, Codex CLI, Gemini CLI, Cursor.",
+      "description": "Proofreads Russian text: typography, bureaucratese, AI-writing tells; scores 0–10",
       "tags": [],
       "repo": "talkstream/ru-text",
       "homepage": "https://github.com/talkstream/ru-text"
@@ -9945,6 +10288,62 @@
       "homepage": "https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered"
     },
     {
+      "name": "academic-figure-skills",
+      "description": "3-skill pack for publication-ready academic figures and architecture diagrams: grounds structure in repos/papers (`fig-analyze`), renders and visually audits with 3+1 style profiles (`fig-draw`), and exports editable PowerPoint with native text boxes (`fig-pptx`)",
+      "tags": [],
+      "repo": "Azhi-ss/academic-figure-skills",
+      "homepage": "https://github.com/Azhi-ss/academic-figure-skills"
+    },
+    {
+      "name": "city2graph",
+      "description": "Build and analyse urban, street, transit, and spatial graphs",
+      "tags": [],
+      "repo": "c2g-dev/city2graph",
+      "homepage": "https://github.com/c2g-dev/city2graph/tree/main/skills/city2graph"
+    },
+    {
+      "name": "embedded-engineering-skills",
+      "description": "27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test",
+      "tags": [],
+      "repo": "wedsamuel1230/embedded-engineering-skills",
+      "homepage": "https://github.com/wedsamuel1230/embedded-engineering-skills"
+    },
+    {
+      "name": "ouba-classmate",
+      "description": "Career skills: deterministic resume-JD matching, mock interviews, employer checks",
+      "tags": [],
+      "repo": "ouxxyy/ouba-classmate",
+      "homepage": "https://github.com/ouxxyy/ouba-classmate"
+    },
+    {
+      "name": "awesome-aeco",
+      "description": "Finds existing open-source AECO tools before you build new ones",
+      "tags": [],
+      "repo": "awesome-aeco/Awesome-AECO",
+      "homepage": "https://github.com/awesome-aeco/Awesome-AECO/tree/main/skills/awesome-aeco"
+    },
+    {
+      "name": "amazon-ppc-advanced-skills",
+      "description": "Amazon Ads PPC diagnosis, growth planning and search-term harvesting",
+      "tags": [],
+      "repo": "nospicyplease/amazon-ppc-advanced-skills",
+      "homepage": "https://github.com/nospicyplease/amazon-ppc-advanced-skills"
+    },
+    {
+      "name": "ThsFund-Skill",
+      "description": "Query portfolios and trade Chinese mutual funds through iFund",
+      "tags": [],
+      "repo": "Hithink-Tech-Org/ThsFund-Skill",
+      "homepage": "https://github.com/Hithink-Tech-Org/ThsFund-Skill"
+    },
+    {
+      "name": "ai-video-pricing",
+      "description": "Live AI video pricing, retry clip costs, and MCP",
+      "tags": [],
+      "repo": "watchingyourback1/ai-video-pricing-index",
+      "homepage": "https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing"
+    },
+    {
       "name": "n8n-code-javascript",
       "description": "JavaScript in n8n Code nodes with data access patterns",
       "tags": [],
@@ -9999,6 +10398,13 @@
       "tags": [],
       "repo": "danoszz/penthera",
       "homepage": "https://github.com/danoszz/penthera/tree/main/skills/penthera"
+    },
+    {
+      "name": "vestige-guardrails",
+      "description": "Blocks destructive shell commands and stores cross-session codebase memory.",
+      "tags": [],
+      "repo": "samvallad33/vestige",
+      "homepage": "https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails"
     }
   ]
 }
