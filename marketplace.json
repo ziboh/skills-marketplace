@@ -8,10 +8,10 @@
     "description": "Hand-picked Agent Skills from leading development teams and the community",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md"
   },
-  "generatedAt": "2026-12-12T12:56:09.755Z",
-  "total": 1363,
+  "generatedAt": "2026-12-13T10:44:55.808Z",
+  "total": 1393,
   "stats": {
-    "withRepo": 1363,
+    "withRepo": 1393,
     "withoutRepo": 0
   },
   "skills": [
@@ -7530,6 +7530,34 @@
       "homepage": "https://github.com/ScrapeAtlas/social-media-agent-skills"
     },
     {
+      "name": "a7s-analytics",
+      "description": "Inventory web analytics and plan verified two-stage migrations",
+      "tags": [],
+      "repo": "A7s-AI/a7s",
+      "homepage": "https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics"
+    },
+    {
+      "name": "popost",
+      "description": "Remake viral social videos and carousels with editable projects",
+      "tags": [],
+      "repo": "PopostAI/popost",
+      "homepage": "https://github.com/PopostAI/popost/tree/main/skills/popost"
+    },
+    {
+      "name": "openshortform",
+      "description": "Audit short videos and research trends across social platforms",
+      "tags": [],
+      "repo": "Virlo-AI/openshortform",
+      "homepage": "https://github.com/Virlo-AI/openshortform"
+    },
+    {
+      "name": "house-skills-kit",
+      "description": "Role-based real estate workflows and calculators for Chinese teams",
+      "tags": [],
+      "repo": "danfeistar/house-skills-kit",
+      "homepage": "https://github.com/danfeistar/house-skills-kit"
+    },
+    {
       "name": "nutrient-agent-skill",
       "description": "Document processing with Nutrient DWS API: convert (PDF/DOCX/XLSX/PPTX/HTML/images), extract text/tables, OCR (20+ languages), redact PII (pattern + AI), watermark, digital signatures, form filling. [MCP server](https://www.npmjs.com/package/@nutrient-sdk/dws-mcp-server) also available.",
       "tags": [],
@@ -8095,6 +8123,34 @@
       "tags": [],
       "repo": "humanpen/humanpen-skill",
       "homepage": "https://github.com/humanpen/humanpen-skill"
+    },
+    {
+      "name": "tailored-resume",
+      "description": "Tailor resumes to job listings while preserving verified experience",
+      "tags": [],
+      "repo": "emrekgn/tailored-resume-skill",
+      "homepage": "https://github.com/emrekgn/tailored-resume-skill"
+    },
+    {
+      "name": "prosode",
+      "description": "Train local writing-style adapters and draft text through MCP",
+      "tags": [],
+      "repo": "jordan-gibbs/prosode",
+      "homepage": "https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md"
+    },
+    {
+      "name": "yuanxing",
+      "description": "Interactive AI prototyping workbench with flow canvas and PRD",
+      "tags": [],
+      "repo": "JasperLin2333/yuanxing",
+      "homepage": "https://github.com/JasperLin2333/yuanxing"
+    },
+    {
+      "name": "AlphaMao_Skills",
+      "description": "Agent workflows for creator research, course planning, and prototyping",
+      "tags": [],
+      "repo": "AlphaMao1/AlphaMao_Skills",
+      "homepage": "https://github.com/AlphaMao1/AlphaMao_Skills"
     },
     {
       "name": "kilo-kit-mcp",
@@ -9441,6 +9497,69 @@
       "homepage": "https://github.com/sendbird/sendbird-client-plugin"
     },
     {
+      "name": "stack-diagram",
+      "description": "Architecture diagrams of your stack with official logos",
+      "tags": [],
+      "repo": "caru-ini/stack-diagram",
+      "homepage": "https://github.com/caru-ini/stack-diagram"
+    },
+    {
+      "name": "no-slop-ui",
+      "description": "Reviews AI-generated interfaces for layout problems and missing states",
+      "tags": [],
+      "repo": "LeoStehlik/no-slop-ui",
+      "homepage": "https://github.com/LeoStehlik/no-slop-ui"
+    },
+    {
+      "name": "shipswift-skills",
+      "description": "SwiftUI components, animations, Metal shaders, charts and iOS backends",
+      "tags": [],
+      "repo": "signerlabs/shipswift-skills",
+      "homepage": "https://github.com/signerlabs/shipswift-skills"
+    },
+    {
+      "name": "hardfence",
+      "description": "Add local guardrails for agent tools and file changes",
+      "tags": [],
+      "repo": "mikaozhao-dot/hardfence",
+      "homepage": "https://github.com/mikaozhao-dot/hardfence"
+    },
+    {
+      "name": "ptechstack",
+      "description": "Compile agent skills and load workflow context on demand",
+      "tags": [],
+      "repo": "TranNhatPhi/ptechstack",
+      "homepage": "https://github.com/TranNhatPhi/ptechstack"
+    },
+    {
+      "name": "echo",
+      "description": "Great engineers' and designers' principles review your code and designs",
+      "tags": [],
+      "repo": "romene-dev/echo",
+      "homepage": "https://github.com/romene-dev/echo"
+    },
+    {
+      "name": "setup-gemini-hub",
+      "description": "Interactive setup and agent scanner for Gemini Local Master Hub",
+      "tags": [],
+      "repo": "441777523/gemini-local-master-hub",
+      "homepage": "https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub"
+    },
+    {
+      "name": "agent-bridge",
+      "description": "Connect local AI coding CLIs to multi-user team chats.",
+      "tags": [],
+      "repo": "nia-teams/agent-bridge",
+      "homepage": "https://github.com/nia-teams/agent-bridge"
+    },
+    {
+      "name": "stringers",
+      "description": "Research mobile apps and run local App Store preflight",
+      "tags": [],
+      "repo": "komako-workshop/stringers",
+      "homepage": "https://github.com/komako-workshop/stringers/tree/main/skills/stringers"
+    },
+    {
       "name": "context-fundamentals",
       "description": "Understand what context is, why it matters, and the anatomy of context in agent systems",
       "tags": [],
@@ -9726,6 +9845,27 @@
       "tags": [],
       "repo": "Memories-ai-labs/Luci-skills",
       "homepage": "https://github.com/Memories-ai-labs/Luci-skills"
+    },
+    {
+      "name": "mq",
+      "description": "Query document structure, then read only the sections you need",
+      "tags": [],
+      "repo": "muqsitnawaz/mq",
+      "homepage": "https://github.com/muqsitnawaz/mq/tree/main/skills/mq"
+    },
+    {
+      "name": "gpt-with-taste",
+      "description": "Plain-language coding rules and judgment calibration for GPT-6.2",
+      "tags": [],
+      "repo": "NB-Corp/gpt-with-taste",
+      "homepage": "https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste"
+    },
+    {
+      "name": "cto-legends",
+      "description": "Single-skill CLI router loading isolated agent modules on demand",
+      "tags": [],
+      "repo": "avalonreset/cto-legends",
+      "homepage": "https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md"
     },
     {
       "name": "universal-examprep-skill",
@@ -10342,6 +10482,76 @@
       "tags": [],
       "repo": "watchingyourback1/ai-video-pricing-index",
       "homepage": "https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing"
+    },
+    {
+      "name": "digital-oracle",
+      "description": "Compares Polymarket and Kalshi odds with macroeconomic indicators",
+      "tags": [],
+      "repo": "komako-workshop/digital-oracle",
+      "homepage": "https://github.com/komako-workshop/digital-oracle"
+    },
+    {
+      "name": "zabbix-ai-skills",
+      "description": "46 skills for operating Zabbix through the Zabbix MCP Server",
+      "tags": [],
+      "repo": "initMAX/zabbix-ai-skills",
+      "homepage": "https://github.com/initMAX/zabbix-ai-skills"
+    },
+    {
+      "name": "artcraft-skills",
+      "description": "20 agent skills for the ArtCraft creative apps",
+      "tags": [],
+      "repo": "midasmatterhorn/artcraft-skills",
+      "homepage": "https://github.com/midasmatterhorn/artcraft-skills"
+    },
+    {
+      "name": "ghibli-stickman-story",
+      "description": "Painted stick-figure story reels from one idea",
+      "tags": [],
+      "repo": "pihu26112005/claude-editing-skills",
+      "homepage": "https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/168-ai-ghibli-stickman-story"
+    },
+    {
+      "name": "one-take-ink-story",
+      "description": "Ink-wash story reels in one continuous camera move",
+      "tags": [],
+      "repo": "pihu26112005/claude-editing-skills",
+      "homepage": "https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/169-ai-one-take-ink-story"
+    },
+    {
+      "name": "optical-design",
+      "description": "Optical design, ray tracing, and 3D physical optics simulation",
+      "tags": [],
+      "repo": "JunLin615/os-optics-kit",
+      "homepage": "https://github.com/JunLin615/os-optics-kit/tree/main/skills/optical-design"
+    },
+    {
+      "name": "AlphaMao-technology-mapping",
+      "description": "Map technology lineages and commercialization with sources and diagrams",
+      "tags": [],
+      "repo": "AlphaMao1/AlphaMao-technology-mapping",
+      "homepage": "https://github.com/AlphaMao1/AlphaMao-technology-mapping"
+    },
+    {
+      "name": "elicitation",
+      "description": "Uncover user values and taste through natural conversation",
+      "tags": [],
+      "repo": "tasteray/skills",
+      "homepage": "https://github.com/tasteray/skills/tree/main/elicitation"
+    },
+    {
+      "name": "recommendations",
+      "description": "Explained, taste-matched recommendations across movies, books, and games",
+      "tags": [],
+      "repo": "tasteray/skills",
+      "homepage": "https://github.com/tasteray/skills/tree/main/recommendations"
+    },
+    {
+      "name": "fintech-skills",
+      "description": "13 fintech engineering skills with vectors and measured evals",
+      "tags": [],
+      "repo": "felipealvarenga/fintech-skills",
+      "homepage": "https://github.com/felipealvarenga/fintech-skills"
     },
     {
       "name": "n8n-code-javascript",
