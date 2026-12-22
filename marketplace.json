@@ -8,10 +8,10 @@
     "description": "Hand-picked Agent Skills from leading development teams and the community",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md"
   },
-  "generatedAt": "2026-12-21T03:04:23.336Z",
-  "total": 1393,
+  "generatedAt": "2026-12-22T04:49:36.896Z",
+  "total": 1434,
   "stats": {
-    "withRepo": 1393,
+    "withRepo": 1434,
     "withoutRepo": 0
   },
   "skills": [
@@ -687,6 +687,30 @@
       "author": "TestMu AI"
     },
     {
+      "name": "accessibility-skill",
+      "description": "Add WCAG accessibility scans to Selenium, Playwright and Cypress tests",
+      "tags": [],
+      "repo": "LambdaTest/agent-skills",
+      "homepage": "https://github.com/LambdaTest/agent-skills/tree/main/accessibility-skill",
+      "author": "TestMu AI"
+    },
+    {
+      "name": "rook-skill",
+      "description": "Test, evaluate and red-team AI agents with Rook CLI",
+      "tags": [],
+      "repo": "LambdaTest/agent-skills",
+      "homepage": "https://github.com/LambdaTest/agent-skills/tree/main/rook-skill",
+      "author": "TestMu AI"
+    },
+    {
+      "name": "embody",
+      "description": "Lease real phones, Macs and Linux desktops for agents",
+      "tags": [],
+      "repo": "LambdaTest/embody",
+      "homepage": "https://github.com/LambdaTest/embody/tree/main/.agents/skills/embody",
+      "author": "TestMu AI"
+    },
+    {
       "name": "skills",
       "description": "Agent skills from [Modem](https://modem.dev/go/awesome-agent-skills), starting with write-discoverable-code",
       "tags": [],
@@ -1148,6 +1172,22 @@
       "tags": [],
       "repo": "clickhouse/skills",
       "homepage": "https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev",
+      "author": "ClickHouse"
+    },
+    {
+      "name": "loom-memory",
+      "description": "Save and recall ClickHouse Loom memories linked to your code",
+      "tags": [],
+      "repo": "ClickHouse/loom",
+      "homepage": "https://github.com/ClickHouse/loom/tree/main/skills/loom-memory",
+      "author": "ClickHouse"
+    },
+    {
+      "name": "loom-code",
+      "description": "Look up code in a ClickHouse Loom index before grepping",
+      "tags": [],
+      "repo": "ClickHouse/loom",
+      "homepage": "https://github.com/ClickHouse/loom/tree/main/skills/loom-code",
       "author": "ClickHouse"
     },
     {
@@ -7377,7 +7417,7 @@
     },
     {
       "name": "saas-marketing-agents",
-      "description": "B2B SaaS marketing team: 90 agents, one orchestrator",
+      "description": "B2B SaaS marketing team: 97 agents, one orchestrator",
       "tags": [],
       "repo": "shalintripathi/saas-marketing-agents",
       "homepage": "https://github.com/shalintripathi/saas-marketing-agents"
@@ -7556,6 +7596,55 @@
       "tags": [],
       "repo": "danfeistar/house-skills-kit",
       "homepage": "https://github.com/danfeistar/house-skills-kit"
+    },
+    {
+      "name": "twitterapi-io",
+      "description": "X/Twitter search, profiles, followers, trends and posting, no OAuth",
+      "tags": [],
+      "repo": "kaitoInfra/twitterapi-io",
+      "homepage": "https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io"
+    },
+    {
+      "name": "autoclip",
+      "description": "Cut long videos into vertical short clips locally via CLI/MCP",
+      "tags": [],
+      "repo": "zhouxiaoka/autoclip",
+      "homepage": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip"
+    },
+    {
+      "name": "dev-skills",
+      "description": "Plan, draft, humanize and audit dev.to posts",
+      "tags": [],
+      "repo": "naheel0/dev-skills",
+      "homepage": "https://github.com/naheel0/dev-skills"
+    },
+    {
+      "name": "open-stanley",
+      "description": "Drafts LinkedIn and X posts in your voice from meetings",
+      "tags": [],
+      "repo": "Harmix/open-stanley",
+      "homepage": "https://github.com/Harmix/open-stanley"
+    },
+    {
+      "name": "app-store-screenshots",
+      "description": "Designs localized App Store and Google Play screenshot sets",
+      "tags": [],
+      "repo": "ParthJadhav/app-store-screenshots",
+      "homepage": "https://github.com/ParthJadhav/app-store-screenshots"
+    },
+    {
+      "name": "sequenzy-email-marketing",
+      "description": "Manage Sequenzy campaigns, sequences, subscribers, and transactional email",
+      "tags": [],
+      "repo": "Sequenzy/skills",
+      "homepage": "https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing"
+    },
+    {
+      "name": "skills",
+      "description": "Multi-model video ads, reels, and carousels with Brand Memory",
+      "tags": [],
+      "repo": "openclips/skills",
+      "homepage": "https://github.com/openclips/skills"
     },
     {
       "name": "nutrient-agent-skill",
@@ -8151,6 +8240,13 @@
       "tags": [],
       "repo": "AlphaMao1/AlphaMao_Skills",
       "homepage": "https://github.com/AlphaMao1/AlphaMao_Skills"
+    },
+    {
+      "name": "COG-second-brain",
+      "description": "Self-evolving Obsidian second brain with 49 skills and verification",
+      "tags": [],
+      "repo": "huytieu/COG-second-brain",
+      "homepage": "https://github.com/huytieu/COG-second-brain"
     },
     {
       "name": "kilo-kit-mcp",
@@ -8798,7 +8894,7 @@
     },
     {
       "name": "lintlang",
-      "description": "Lint agent instructions for ambiguous tools and missing bounds",
+      "description": "Find conflicting agent instructions and unbounded retries before runtime",
       "tags": [],
       "repo": "hermes-labs-ai/lintlang",
       "homepage": "https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md"
@@ -8875,7 +8971,7 @@
     },
     {
       "name": "little-canary",
-      "description": "Screen inbound text with a sacrificial canary",
+      "description": "Screen untrusted text for prompt injection before the primary model",
       "tags": [],
       "repo": "hermes-labs-ai/little-canary",
       "homepage": "https://github.com/hermes-labs-ai/little-canary/blob/main/.agents/skills/little-canary/SKILL.md"
@@ -9427,11 +9523,11 @@
       "homepage": "https://github.com/testland/qa"
     },
     {
-      "name": "awesome-agent-skills",
+      "name": "agent-skills",
       "description": "50 skills for code review, audits, testing, debugging and git",
       "tags": [],
-      "repo": "khasky/awesome-agent-skills",
-      "homepage": "https://github.com/khasky/awesome-agent-skills"
+      "repo": "khasky/agent-skills",
+      "homepage": "https://github.com/khasky/agent-skills"
     },
     {
       "name": "suzhe-ui",
@@ -9558,6 +9654,118 @@
       "tags": [],
       "repo": "komako-workshop/stringers",
       "homepage": "https://github.com/komako-workshop/stringers/tree/main/skills/stringers"
+    },
+    {
+      "name": "agentic-tools",
+      "description": "44 Meta Quest and Horizon OS skills with metavr CLI",
+      "tags": [],
+      "repo": "meta-quest/agentic-tools",
+      "homepage": "https://github.com/meta-quest/agentic-tools"
+    },
+    {
+      "name": "iphone-control",
+      "description": "Control real iPhones and iPads over USB or Wi-Fi",
+      "tags": [],
+      "repo": "Derrors/iphone-control",
+      "homepage": "https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control"
+    },
+    {
+      "name": "revyl-cli",
+      "description": "Run and verify apps on cloud iOS and Android devices",
+      "tags": [],
+      "repo": "RevylAI/revyl-cli",
+      "homepage": "https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli"
+    },
+    {
+      "name": "qovery-skills",
+      "description": "Deploy and troubleshoot Kubernetes apps in your cloud with Qovery",
+      "tags": [],
+      "repo": "Qovery/qovery-skills",
+      "homepage": "https://github.com/Qovery/qovery-skills"
+    },
+    {
+      "name": "diting",
+      "description": "Rust web engine for agents: rendering, search, extraction, no Chromium",
+      "tags": [],
+      "repo": "yinnho/diting",
+      "homepage": "https://github.com/yinnho/diting"
+    },
+    {
+      "name": "ios-marketing-capture",
+      "description": "Captures localized SwiftUI screenshots with seeded demo data",
+      "tags": [],
+      "repo": "ParthJadhav/ios-marketing-capture",
+      "homepage": "https://github.com/ParthJadhav/ios-marketing-capture"
+    },
+    {
+      "name": "bklit-ui",
+      "description": "Build, theme and migrate animated React charts with Bklit UI",
+      "tags": [],
+      "repo": "bklit/bklit-ui",
+      "homepage": "https://github.com/bklit/bklit-ui/tree/main/skills"
+    },
+    {
+      "name": "drawio-diagrams",
+      "description": "Editable .drawio diagrams with orthogonal routing and native export",
+      "tags": [],
+      "repo": "websanya/drawio-diagrams",
+      "homepage": "https://github.com/websanya/drawio-diagrams"
+    },
+    {
+      "name": "magic-ui",
+      "description": "Build animated React and Tailwind UIs with Magic UI",
+      "tags": [],
+      "repo": "magicuidesign/magicui",
+      "homepage": "https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui"
+    },
+    {
+      "name": "swift-security-skill",
+      "description": "Keychain, biometrics, CryptoKit and Secure Enclave for Apple platforms",
+      "tags": [],
+      "repo": "ivan-magda/swift-security-skill",
+      "homepage": "https://github.com/ivan-magda/swift-security-skill/tree/main/swift-security-expert"
+    },
+    {
+      "name": "mobile-design-skills",
+      "description": "Platform-native iOS and Android UI design that doesn't look AI-generated",
+      "tags": [],
+      "repo": "ivan-magda/mobile-design-skills",
+      "homepage": "https://github.com/ivan-magda/mobile-design-skills"
+    },
+    {
+      "name": "vibe-game-publishing",
+      "description": "Plan indie game launches across 20 global platforms",
+      "tags": [],
+      "repo": "LumioGames/vibe-game-publishing",
+      "homepage": "https://github.com/LumioGames/vibe-game-publishing"
+    },
+    {
+      "name": "og-social-card-audit",
+      "description": "Audit OpenGraph and Twitter cards, favicons and LCP images offline",
+      "tags": [],
+      "repo": "RaphaelAI-OpenLab/raphael-agent-skills",
+      "homepage": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/tree/main/skills/og-social-card-audit"
+    },
+    {
+      "name": "find-design-skills",
+      "description": "Search and compare 800+ tested open-source design skills",
+      "tags": [],
+      "repo": "komako-workshop/awesome-tested-design-skills",
+      "homepage": "https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills"
+    },
+    {
+      "name": "code2image-master",
+      "description": "Turn prompts into high-quality, editable artwork drawn with code",
+      "tags": [],
+      "repo": "Correr-Zhou/code2image-master",
+      "homepage": "https://github.com/Correr-Zhou/code2image-master"
+    },
+    {
+      "name": "qa-signoff",
+      "description": "Playwright regression tests for heavy multi-role, multi-device web apps",
+      "tags": [],
+      "repo": "IvanRublev/qa-signoff",
+      "homepage": "https://github.com/IvanRublev/qa-signoff"
     },
     {
       "name": "context-fundamentals",
@@ -9866,6 +10074,20 @@
       "tags": [],
       "repo": "avalonreset/cto-legends",
       "homepage": "https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md"
+    },
+    {
+      "name": "use-tinyfish",
+      "description": "Search the web, read pages, and automate websites",
+      "tags": [],
+      "repo": "tinyfish-io/tinyfish-cookbook",
+      "homepage": "https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish"
+    },
+    {
+      "name": "claude-ready",
+      "description": "Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks",
+      "tags": [],
+      "repo": "shifulegend/claude-ready",
+      "homepage": "https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready"
     },
     {
       "name": "universal-examprep-skill",
@@ -10552,6 +10774,76 @@
       "tags": [],
       "repo": "felipealvarenga/fintech-skills",
       "homepage": "https://github.com/felipealvarenga/fintech-skills"
+    },
+    {
+      "name": "roblox-style-video",
+      "description": "Plan vertical Roblox shorts and preview character proportions locally",
+      "tags": [],
+      "repo": "yuzhang-zhong/roblox-style-video",
+      "homepage": "https://github.com/yuzhang-zhong/roblox-style-video/tree/main/skills/roblox-style-video"
+    },
+    {
+      "name": "skills",
+      "description": "Crypto market and on-chain DEX data via CoinPaprika and DexPaprika",
+      "tags": [],
+      "repo": "coinpaprika/skills",
+      "homepage": "https://github.com/coinpaprika/skills"
+    },
+    {
+      "name": "sorftime-seller-agent",
+      "description": "Product research MCP skill for Amazon, Walmart, TikTok, 1688",
+      "tags": [],
+      "repo": "DannylydST/sorftime-seller-agent",
+      "homepage": "https://github.com/DannylydST/sorftime-seller-agent"
+    },
+    {
+      "name": "fitatu-diary",
+      "description": "Log meals and check calories in the Fitatu calorie counter",
+      "tags": [],
+      "repo": "Jezue/fitatu_library",
+      "homepage": "https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary"
+    },
+    {
+      "name": "vike-data-cli",
+      "description": "Hyperliquid, Polymarket, CEX perps and wallet data for agents",
+      "tags": [],
+      "repo": "vike-io/vike-data-cli",
+      "homepage": "https://github.com/vike-io/vike-data-cli"
+    },
+    {
+      "name": "papergarden",
+      "description": "Make and print a personalized illustrated book",
+      "tags": [],
+      "repo": "ocluf/papergarden-mcp",
+      "homepage": "https://github.com/ocluf/papergarden-mcp/tree/main/skills/papergarden"
+    },
+    {
+      "name": "chainstack",
+      "description": "Deploy and manage blockchain nodes across 70+ protocols via MCP",
+      "tags": [],
+      "repo": "chainstacklabs/mcp-server",
+      "homepage": "https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack"
+    },
+    {
+      "name": "yolf",
+      "description": "Training-free adaptive small-object detection for high-resolution imagery",
+      "tags": [],
+      "repo": "auraflaa/yolf",
+      "homepage": "https://github.com/auraflaa/yolf/tree/main/skills/yolf"
+    },
+    {
+      "name": "skills",
+      "description": "Official Kling AI skills for video, image, and audio generation",
+      "tags": [],
+      "repo": "klingai-tech/skills",
+      "homepage": "https://github.com/klingai-tech/skills"
+    },
+    {
+      "name": "screenplay-skills",
+      "description": "AI microdrama script writing and shot breakdown skills",
+      "tags": [],
+      "repo": "PlotPartyAI/screenplay-skills",
+      "homepage": "https://github.com/PlotPartyAI/screenplay-skills"
     },
     {
       "name": "n8n-code-javascript",
