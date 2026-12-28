@@ -8,10 +8,10 @@
     "description": "Hand-picked Agent Skills from leading development teams and the community",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md"
   },
-  "generatedAt": "2026-12-27T03:22:36.222Z",
-  "total": 1434,
+  "generatedAt": "2026-12-28T03:51:55.178Z",
+  "total": 1455,
   "stats": {
-    "withRepo": 1434,
+    "withRepo": 1455,
     "withoutRepo": 0
   },
   "skills": [
@@ -8249,6 +8249,55 @@
       "homepage": "https://github.com/huytieu/COG-second-brain"
     },
     {
+      "name": "qrcode-barcode-scanner",
+      "description": "Read QR codes and barcodes in image files, locally",
+      "tags": [],
+      "repo": "qrcode-ai-com/qrcode-barcode-scanner-rust",
+      "homepage": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/skills/qrcode-barcode-scanner"
+    },
+    {
+      "name": "slide",
+      "description": "Reusable HTML slide templates and charts for AI agents.",
+      "tags": [],
+      "repo": "airoasting/slide",
+      "homepage": "https://github.com/airoasting/slide"
+    },
+    {
+      "name": "prompt-master",
+      "description": "Improves rough prompts and suggests a model and effort level",
+      "tags": [],
+      "repo": "nishkarsh-shah/prompt-master",
+      "homepage": "https://github.com/nishkarsh-shah/prompt-master"
+    },
+    {
+      "name": "bibigpt-skill",
+      "description": "Summarize YouTube, Bilibili and podcasts with timestamped notes",
+      "tags": [],
+      "repo": "JimmyLv/bibigpt-skill",
+      "homepage": "https://github.com/JimmyLv/bibigpt-skill"
+    },
+    {
+      "name": "skills",
+      "description": "Wondel.ai Skills: product, marketing, design and code methods from books",
+      "tags": [],
+      "repo": "wondelai/skills",
+      "homepage": "https://github.com/wondelai/skills"
+    },
+    {
+      "name": "x0x",
+      "description": "Lets all your AIs talk to each other",
+      "tags": [],
+      "repo": "saorsa-labs/x0x",
+      "homepage": "https://github.com/saorsa-labs/x0x"
+    },
+    {
+      "name": "brooks-review",
+      "description": "Reviews code against architectural principles from classic engineering books",
+      "tags": [],
+      "repo": "hyhmrright/brooks-lint",
+      "homepage": "https://github.com/hyhmrright/brooks-lint/tree/main/skills/brooks-review"
+    },
+    {
       "name": "kilo-kit-mcp",
       "description": "Comprehensive library of 177 curated skills paired with an MCP runtime enforcing protocol-level C4 workflow gates, hard-gated command execution with security guardrails, and 5 cognitive reasoning engines (Tree of Thoughts DAG, Adversarial Grilling, 5-Whys Root Cause Tracer, Context Compactor, Self-Evolution) for Claude Code, Cursor, Antigravity, and Codex",
       "tags": [],
@@ -9768,6 +9817,34 @@
       "homepage": "https://github.com/IvanRublev/qa-signoff"
     },
     {
+      "name": "ui-ux-suite",
+      "description": "Finds design bugs by file and line, with fixes",
+      "tags": [],
+      "repo": "Aboudjem/ui-ux-suite",
+      "homepage": "https://github.com/Aboudjem/ui-ux-suite"
+    },
+    {
+      "name": "igotchu",
+      "description": "Evidence-gated security, SEO, and production-readiness audit skill",
+      "tags": [],
+      "repo": "abhijeeth12/igotchu",
+      "homepage": "https://github.com/abhijeeth12/igotchu"
+    },
+    {
+      "name": "LumioAgentSpec",
+      "description": "Spec-driven agent workflows with independent adversarial code review",
+      "tags": [],
+      "repo": "LumioGames/LumioAgentSpec",
+      "homepage": "https://github.com/LumioGames/LumioAgentSpec"
+    },
+    {
+      "name": "plex",
+      "description": "Coordinate coding agents across Codex, Claude Code and Antigravity",
+      "tags": [],
+      "repo": "pnetcloud/plex-ai",
+      "homepage": "https://github.com/pnetcloud/plex-ai"
+    },
+    {
       "name": "context-fundamentals",
       "description": "Understand what context is, why it matters, and the anatomy of context in agent systems",
       "tags": [],
@@ -10088,6 +10165,34 @@
       "tags": [],
       "repo": "shifulegend/claude-ready",
       "homepage": "https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready"
+    },
+    {
+      "name": "memorax-code",
+      "description": "Save and recall project decisions across coding sessions.",
+      "tags": [],
+      "repo": "memorax-ai/memorax-code",
+      "homepage": "https://github.com/memorax-ai/memorax-code/tree/main/packages/ts/memorax-code-codex-adapter/skills/memorax-code"
+    },
+    {
+      "name": "krouter",
+      "description": "Local plain-Markdown agent memory that cites pages and refuses absence.",
+      "tags": [],
+      "repo": "398894496-arch/KRouter",
+      "homepage": "https://github.com/398894496-arch/KRouter/tree/main/skill/krouter"
+    },
+    {
+      "name": "drive9",
+      "description": "Persistent filesystem, FUSE mounts, and semantic search for agents",
+      "tags": [],
+      "repo": "mem9-ai/drive9",
+      "homepage": "https://github.com/mem9-ai/drive9/tree/main/skills/drive9"
+    },
+    {
+      "name": "everos-memory",
+      "description": "Local-first Markdown persistent memory for AI agents via MCP",
+      "tags": [],
+      "repo": "EverMind-AI/EverOS",
+      "homepage": "https://github.com/EverMind-AI/EverOS/tree/main/skills/everos-memory"
     },
     {
       "name": "universal-examprep-skill",
@@ -10844,6 +10949,48 @@
       "tags": [],
       "repo": "PlotPartyAI/screenplay-skills",
       "homepage": "https://github.com/PlotPartyAI/screenplay-skills"
+    },
+    {
+      "name": "levea-ai-video-editor",
+      "description": "Edit, caption, reframe and export video from your agent",
+      "tags": [],
+      "repo": "brajendrak00068/agentic-ai-video-production",
+      "homepage": "https://github.com/brajendrak00068/agentic-ai-video-production/tree/main/skills/levea-ai-video-editor"
+    },
+    {
+      "name": "skills",
+      "description": "Official Magic Hour skills for image, video, and voice workflows",
+      "tags": [],
+      "repo": "magichourhq/skills",
+      "homepage": "https://github.com/magichourhq/skills"
+    },
+    {
+      "name": "roblox-skills",
+      "description": "27 skills for Roblox games: UI, effects, Luau, saves, release",
+      "tags": [],
+      "repo": "RoDesignerAI/roblox-skills",
+      "homepage": "https://github.com/RoDesignerAI/roblox-skills"
+    },
+    {
+      "name": "motion-kit",
+      "description": "Code-drawn films, explainers and vertical shorts rendered to MP4",
+      "tags": [],
+      "repo": "kiselas/every-frame-is-code",
+      "homepage": "https://github.com/kiselas/every-frame-is-code"
+    },
+    {
+      "name": "AgentFigureGallery",
+      "description": "Self-evolving visual taste memory for scientific plotting",
+      "tags": [],
+      "repo": "Dsadd4/AgentFigureGallery",
+      "homepage": "https://github.com/Dsadd4/AgentFigureGallery"
+    },
+    {
+      "name": "pid-tuning",
+      "description": "Analyze PID response logs and check proposed gain changes",
+      "tags": [],
+      "repo": "KINGSTON-115/llm-pid-tuner",
+      "homepage": "https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning"
     },
     {
       "name": "n8n-code-javascript",
