@@ -8,10 +8,10 @@
     "description": "Hand-picked Agent Skills from leading development teams and the community",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md"
   },
-  "generatedAt": "2026-12-31T04:16:42.458Z",
-  "total": 1455,
+  "generatedAt": "2027-01-01T04:35:50.494Z",
+  "total": 1486,
   "stats": {
-    "withRepo": 1455,
+    "withRepo": 1486,
     "withoutRepo": 0
   },
   "skills": [
@@ -7066,13 +7066,6 @@
       "homepage": "https://github.com/appeeky/aso-skills"
     },
     {
-      "name": "wonda",
-      "description": "AI content creation: images, video, music, audio, editing, publishing",
-      "tags": [],
-      "repo": "degausai/wonda",
-      "homepage": "https://github.com/degausai/wonda"
-    },
-    {
       "name": "postiz-agent",
       "description": "Schedule social media posts across 28+ platforms programmatically",
       "tags": [],
@@ -7218,13 +7211,6 @@
       "tags": [],
       "repo": "socai-io/jev-social",
       "homepage": "https://github.com/socai-io/jev-social/tree/v0.1.10/skills/jev-social"
-    },
-    {
-      "name": "vibe-prospecting",
-      "description": "B2B prospecting enrichment and GTM data workflows",
-      "tags": [],
-      "repo": "explorium-ai/vibeprospecting-plugin",
-      "homepage": "https://github.com/explorium-ai/vibeprospecting-plugin/tree/main/skills/vibe-prospecting"
     },
     {
       "name": "formosa-humanizer",
@@ -7598,13 +7584,6 @@
       "homepage": "https://github.com/danfeistar/house-skills-kit"
     },
     {
-      "name": "twitterapi-io",
-      "description": "X/Twitter search, profiles, followers, trends and posting, no OAuth",
-      "tags": [],
-      "repo": "kaitoInfra/twitterapi-io",
-      "homepage": "https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io"
-    },
-    {
       "name": "autoclip",
       "description": "Cut long videos into vertical short clips locally via CLI/MCP",
       "tags": [],
@@ -7645,6 +7624,34 @@
       "tags": [],
       "repo": "openclips/skills",
       "homepage": "https://github.com/openclips/skills"
+    },
+    {
+      "name": "write-like-me",
+      "description": "Drafts posts and emails from an editable writing profile",
+      "tags": [],
+      "repo": "HopLittleBunny/write-like-me",
+      "homepage": "https://github.com/HopLittleBunny/write-like-me/tree/main/skills/write-like-me"
+    },
+    {
+      "name": "avoid-ai-writing",
+      "description": "Audits and rewrites text to remove AI writing patterns",
+      "tags": [],
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "homepage": "https://github.com/conorbronsdon/avoid-ai-writing"
+    },
+    {
+      "name": "hongyan",
+      "description": "Compare public creator engagement through the optional Hongyan browser extension",
+      "tags": [],
+      "repo": "zhangxun-ai/hongyan-mcp",
+      "homepage": "https://github.com/zhangxun-ai/hongyan-mcp/blob/main/SKILL.md"
+    },
+    {
+      "name": "postkey-mcp",
+      "description": "Automate Instagram DMs and schedule posts across 21 networks",
+      "tags": [],
+      "repo": "Rabbithole-llc/postkey-mcp",
+      "homepage": "https://github.com/Rabbithole-llc/postkey-mcp"
     },
     {
       "name": "nutrient-agent-skill",
@@ -8289,6 +8296,34 @@
       "tags": [],
       "repo": "saorsa-labs/x0x",
       "homepage": "https://github.com/saorsa-labs/x0x"
+    },
+    {
+      "name": "teach-me-everything",
+      "description": "Turn any topic or notes into an interactive study book",
+      "tags": [],
+      "repo": "atharva557/teach-me-everything",
+      "homepage": "https://github.com/atharva557/teach-me-everything"
+    },
+    {
+      "name": "claude-skills",
+      "description": "Seven human-in-the-loop business operations skills for Claude and Claude Code",
+      "tags": [],
+      "repo": "Rabbithole-llc/claude-skills",
+      "homepage": "https://github.com/Rabbithole-llc/claude-skills"
+    },
+    {
+      "name": "career-centre",
+      "description": "Checks job requirements against CV evidence before tailoring applications",
+      "tags": [],
+      "repo": "HopLittleBunny/career-centre",
+      "homepage": "https://github.com/HopLittleBunny/career-centre/tree/main/plugins/claude-career-centre/skills/career-centre"
+    },
+    {
+      "name": "claude-ghost-writer",
+      "description": "Write full books: onboarding, drafting, hostile critique, integration",
+      "tags": [],
+      "repo": "simonediroma/claude-ghost-writer",
+      "homepage": "https://github.com/simonediroma/claude-ghost-writer"
     },
     {
       "name": "brooks-review",
@@ -9320,13 +9355,6 @@
       "homepage": "https://github.com/momentic-ai/skills"
     },
     {
-      "name": "checking-a-page",
-      "description": "Check a web page by driving every control in Chromium",
-      "tags": [],
-      "repo": "awss1i/assay",
-      "homepage": "https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page"
-    },
-    {
       "name": "100x-engineer-skill",
       "description": "Agentic engineering with formal verification and independent model review.",
       "tags": [],
@@ -9402,13 +9430,6 @@
       "tags": [],
       "repo": "HKTITAN/skills",
       "homepage": "https://github.com/HKTITAN/skills"
-    },
-    {
-      "name": "oya-browser",
-      "description": "Real Chrome browser automation and Playwright playbooks for coding agents",
-      "tags": [],
-      "repo": "OyadotAI/oya-browser",
-      "homepage": "https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser"
     },
     {
       "name": "FlutterGuard",
@@ -9684,13 +9705,6 @@
       "homepage": "https://github.com/romene-dev/echo"
     },
     {
-      "name": "setup-gemini-hub",
-      "description": "Interactive setup and agent scanner for Gemini Local Master Hub",
-      "tags": [],
-      "repo": "441777523/gemini-local-master-hub",
-      "homepage": "https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub"
-    },
-    {
       "name": "agent-bridge",
       "description": "Connect local AI coding CLIs to multi-user team chats.",
       "tags": [],
@@ -9843,6 +9857,146 @@
       "tags": [],
       "repo": "pnetcloud/plex-ai",
       "homepage": "https://github.com/pnetcloud/plex-ai"
+    },
+    {
+      "name": "froala-ai-assist",
+      "description": "Integrate AI-assisted editing with secure backend connections.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-ai-assist"
+    },
+    {
+      "name": "froala-custom-plugins",
+      "description": "Build custom Froala editor plugins, commands, and buttons.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-custom-plugins"
+    },
+    {
+      "name": "froala-document-features",
+      "description": "Implement Word, Markdown, Track Changes, and collaboration features.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-document-features"
+    },
+    {
+      "name": "froala-error-diagnosis",
+      "description": "Diagnose editor initialization, configuration, and plugin issues.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-error-diagnosis"
+    },
+    {
+      "name": "froala-filestack-integration",
+      "description": "Integrate Filestack file pickers and media uploads.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-filestack-integration"
+    },
+    {
+      "name": "froala-initialization-and-sdks",
+      "description": "Initialize Froala across JavaScript frameworks and SDKs.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-initialization-and-sdks"
+    },
+    {
+      "name": "froala-methods-and-events",
+      "description": "Use editor methods, events, and content APIs.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-methods-and-events"
+    },
+    {
+      "name": "froala-migrate",
+      "description": "Migrate existing rich text editor integrations to Froala.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-migrate"
+    },
+    {
+      "name": "froala-upgrade",
+      "description": "Upgrade Froala versions and resolve compatibility issues.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-upgrade"
+    },
+    {
+      "name": "froala-uploads-and-storage",
+      "description": "Implement secure uploads with server SDKs and cloud storage.",
+      "tags": [],
+      "repo": "froala/froala-skills",
+      "homepage": "https://github.com/froala/froala-skills/tree/master/skills/froala-uploads-and-storage"
+    },
+    {
+      "name": "sightline",
+      "description": "Screenshot Windows windows, map coordinates, measure process resources",
+      "tags": [],
+      "repo": "sao-coding/sightline",
+      "homepage": "https://github.com/sao-coding/sightline/tree/main/skills/sightline"
+    },
+    {
+      "name": "kokonutui",
+      "description": "Find and install React UI and AI chat components",
+      "tags": [],
+      "repo": "kokonut-labs/kokonutui",
+      "homepage": "https://github.com/kokonut-labs/kokonutui/tree/main/plugins/kokonutui/skills/kokonutui"
+    },
+    {
+      "name": "llm-json-healer",
+      "description": "Repair malformed JSON locally in Python or TypeScript",
+      "tags": [],
+      "repo": "aw3703/batchin-public",
+      "homepage": "https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer"
+    },
+    {
+      "name": "zdr-secret-guard",
+      "description": "Redact secrets locally before sending model requests",
+      "tags": [],
+      "repo": "aw3703/batchin-public",
+      "homepage": "https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard"
+    },
+    {
+      "name": "crg-review-pr",
+      "description": "Call-graph blast-radius PR review skill using local AST graphs",
+      "tags": [],
+      "repo": "n24q02m/claude-plugins",
+      "homepage": "https://github.com/n24q02m/claude-plugins/tree/main/plugins/crg/skills/review-pr"
+    },
+    {
+      "name": "vibeview-agent",
+      "description": "Run and test apps on cloud phones and real TVs",
+      "tags": [],
+      "repo": "vibeview/skills",
+      "homepage": "https://github.com/vibeview/skills/tree/main/skills/vibeview-agent"
+    },
+    {
+      "name": "pressplot",
+      "description": "Zero-dependency SVG charts and multi-chart HTML reports",
+      "tags": [],
+      "repo": "tony-sha/pressplot",
+      "homepage": "https://github.com/tony-sha/pressplot/tree/main/skills/pressplot"
+    },
+    {
+      "name": "phone-cli",
+      "description": "Control real iPhones (iOS 27+) and Androids via CLI",
+      "tags": [],
+      "repo": "lusor-ai/phone-cli",
+      "homepage": "https://github.com/lusor-ai/phone-cli/tree/main/skills/phone"
+    },
+    {
+      "name": "riglint",
+      "description": "Audit agent rigs for context tax, collisions, and drift",
+      "tags": [],
+      "repo": "tony-sha/riglint",
+      "homepage": "https://github.com/tony-sha/riglint/tree/main/skills/riglint"
+    },
+    {
+      "name": "runcrate",
+      "description": "Rent and manage on-demand cloud GPUs via Runcrate",
+      "tags": [],
+      "repo": "runcrateai/runcrate-mcp",
+      "homepage": "https://github.com/runcrateai/runcrate-mcp/tree/main/skills/runcrate"
     },
     {
       "name": "context-fundamentals",
@@ -10991,6 +11145,69 @@
       "tags": [],
       "repo": "KINGSTON-115/llm-pid-tuner",
       "homepage": "https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning"
+    },
+    {
+      "name": "tabretake",
+      "description": "Records repeatable demo GIFs and vertical videos",
+      "tags": [],
+      "repo": "gnawbit/tabretake",
+      "homepage": "https://github.com/gnawbit/tabretake"
+    },
+    {
+      "name": "claymation",
+      "description": "Make stop-motion clay scenes, loops and games in Three.js",
+      "tags": [],
+      "repo": "fournarin/claymation",
+      "homepage": "https://github.com/fournarin/claymation/tree/main/skills/claymation"
+    },
+    {
+      "name": "exile-mcp",
+      "description": "Five skills for Path of Exile 2 crafting and trade",
+      "tags": [],
+      "repo": "grayslawson/exile-mcp",
+      "homepage": "https://github.com/grayslawson/exile-mcp/tree/main/skills"
+    },
+    {
+      "name": "skillry-skills",
+      "description": "Create motion graphics, videos, slide decks, and visuals",
+      "tags": [],
+      "repo": "yihui-dev/skillry-skills",
+      "homepage": "https://github.com/yihui-dev/skillry-skills"
+    },
+    {
+      "name": "splytters",
+      "description": "Embedding-based adversarial, overlap, balanced, and curriculum data splits for Python",
+      "tags": [],
+      "repo": "gxlarson/splytters",
+      "homepage": "https://github.com/gxlarson/splytters/tree/main/skills/splytters"
+    },
+    {
+      "name": "popnow-skills",
+      "description": "AI video, image, music, and speech generation with USD quotes",
+      "tags": [],
+      "repo": "popnow-ai/popnow-skills",
+      "homepage": "https://github.com/popnow-ai/popnow-skills"
+    },
+    {
+      "name": "birdeye-data-ai",
+      "description": "Official Birdeye Data skills for token and wallet research",
+      "tags": [],
+      "repo": "birdeye-so/birdeye-data-ai",
+      "homepage": "https://github.com/birdeye-so/birdeye-data-ai/tree/main/packages/birdeye-skills"
+    },
+    {
+      "name": "dubai-property-skills",
+      "description": "Cited Dubai real estate fees, mortgage, and rent calculators",
+      "tags": [],
+      "repo": "taza-ae/dubai-property-skills",
+      "homepage": "https://github.com/taza-ae/dubai-property-skills"
+    },
+    {
+      "name": "mozhenzhen",
+      "description": "Verify AI API relays, compare model prices and free quotas",
+      "tags": [],
+      "repo": "mozhenzhen/mozhenzhen-skill",
+      "homepage": "https://github.com/mozhenzhen/mozhenzhen-skill/tree/main/skills/mozhenzhen"
     },
     {
       "name": "n8n-code-javascript",
